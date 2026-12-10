@@ -1,7 +1,7 @@
 version: '3'
 services:
   router1:
-    image: hydrokhoos/ndn-all:latest
+    image: hydrokhoos/ndn-all:202604291515@sha256:6b64d05e5e2e2440453235b7045746120599b4a11b1290d7b3d24d95c0dc581f
     container_name: router1
     tty: true
     volumes:
@@ -16,7 +16,7 @@ services:
     command: [ "/bin/sh", "/startRouter.sh" ]
 
   router2:
-    image: hydrokhoos/ndn-all:latest
+    image: hydrokhoos/ndn-all:202604291515@sha256:6b64d05e5e2e2440453235b7045746120599b4a11b1290d7b3d24d95c0dc581f
     container_name: router2
     tty: true
     volumes:
@@ -31,7 +31,7 @@ services:
     command: [ "/bin/sh", "/startRouter.sh" ]
 
   router3:
-    image: hydrokhoos/ndn-all:latest
+    image: hydrokhoos/ndn-all:202604291515@sha256:6b64d05e5e2e2440453235b7045746120599b4a11b1290d7b3d24d95c0dc581f
     container_name: router3
     tty: true
     volumes:
@@ -46,7 +46,7 @@ services:
     command: [ "/bin/sh", "/startRouter.sh" ]
 
   pc1:
-    image: hydrokhoos/ndn-all:latest
+    image: hydrokhoos/ndn-all:202604291515@sha256:6b64d05e5e2e2440453235b7045746120599b4a11b1290d7b3d24d95c0dc581f
     container_name: pc1
     tty: true
     environment:
@@ -64,7 +64,7 @@ services:
     command: [ "/bin/sh", "/startPC.sh" ]
 
   pc2:
-    image: hydrokhoos/ndn-all:latest
+    image: hydrokhoos/ndn-all:202604291515@sha256:6b64d05e5e2e2440453235b7045746120599b4a11b1290d7b3d24d95c0dc581f
     container_name: pc2
     tty: true
     environment:
@@ -82,7 +82,7 @@ services:
     command: [ "/bin/sh", "/startPC.sh" ]
 
   pc3:
-    image: hydrokhoos/ndn-all:latest
+    image: hydrokhoos/ndn-all:202604291515@sha256:6b64d05e5e2e2440453235b7045746120599b4a11b1290d7b3d24d95c0dc581f
     container_name: pc3
     tty: true
     environment:
